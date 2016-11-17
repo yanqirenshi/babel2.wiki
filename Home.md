@@ -4,15 +4,15 @@ Welcome to the babel2 wiki!
 
 ### general user API
 
-| symbol                        | type | file           |
-|-------------------------------|------|----------------|
-| *default-character-encoding*  | var  | encodings.lisp |
-| list-character-encodings      | func | encodings.lisp |
-| string-to-octets              | func | strings.lisp   |
-| octets-to-string              | func | strings.lisp   |
-| concatenate-strings-to-octets | func | strings.lisp   |
-| string-size-in-octets         | func | strings.lisp   |
-| vector-size-in-chars          | func | strings.lisp   |
+| symbol                         | type | file           |
+|--------------------------------|------|----------------|
+| \*default-character-encoding\* | var  | encodings.lisp |
+| list-character-encodings       | func | encodings.lisp |
+| string-to-octets               | func | strings.lisp   |
+| octets-to-string               | func | strings.lisp   |
+| concatenate-strings-to-octets  | func | strings.lisp   |
+| string-size-in-octets          | func | strings.lisp   |
+| vector-size-in-chars           | func | strings.lisp   |
 
 ### types
 
@@ -34,7 +34,7 @@ Welcome to the babel2 wiki!
 
 | symbol                    | type   | file                 |
 |---------------------------|--------|----------------------|
-| *default-eol-style*       | var    | external-format.lisp |
+| \*default-eol-style\*     | var    | external-format.lisp |
 | external-format           | class  | external-format.lisp |
 | external-format-encoding  | reader | external-format.lisp |
 | external-format-eol-style | reader | external-format.lisp |
@@ -44,20 +44,32 @@ Welcome to the babel2 wiki!
 
 ### conditions
 
+#### Error
+
 | symbol                          | type      | file             |
 |---------------------------------|-----------|------------------|
 | character-coding-error          | condition | encodings.lisp   |
 | character-coding-error-encoding | reader    | encodings.lisp   |
 | character-coding-error-buffer   | reader    | encodings.lisp   |
 | character-coding-error-position | reader    | encodings.lisp   |
+
+| symbol                          | type      | file             |
+|---------------------------------|-----------|------------------|
 | character-decoding-error        | condition | encodings.lisp   |
 | character-decoding-error-octets | reader    | encodings.lisp   |
 | character-encoding-error        | condition | encodings.lisp   |
 | character-encoding-error-code   | reader    | encodings.lisp   |
+
+| symbol                          | type      | file             |
+|---------------------------------|-----------|------------------|
 | end-of-input-in-character       | condition | encodings.lisp   |
 | character-out-of-range          | condition | encodings.lisp   |
 | invalid-utf8-starter-byte       | condition | enc-unicode.lisp |
 | invalid-utf8-continuation-byte  | condition | enc-unicode.lisp |
 | overlong-utf8-sequence          | condition | enc-unicode.lisp |
-| retry-code                      | symbol    | enc-jpn.lisp     |
 
+#### Retry
+
+| symbol                          | type      | file             |
+|---------------------------------|-----------|------------------|
+| retry-code                      | symbol    | enc-jpn.lisp     |
